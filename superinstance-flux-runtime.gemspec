@@ -14,8 +14,6 @@ Gem::Specification.new do |spec|
   spec.license = 'MIT'
   spec.homepage = 'https://github.com/SuperInstance/superinstance-flux-runtime'
   spec.files = Dir['lib/**/*.rb']
-  spec.bindir = 'exe'
-  spec.executables = ['flux']
   spec.required_ruby_version = '>= 3.0'
   spec.add_development_dependency 'rspec', '~> 3.12'
 end
