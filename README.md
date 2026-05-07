@@ -1,4 +1,6 @@
 # SuperInstance FLUX Runtime
+[![Ruby Gem](https://img.shields.io/gem/v/superinstance-flux-runtime?style=flat&label=gem)](https://rubygems.org/gems/superinstance-flux-runtime)
+
 
 A pure Ruby implementation of the FLUX ISA v3.0 virtual machine with runtime metaprogramming capabilities.
 

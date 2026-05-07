@@ -2,7 +2,7 @@
 
 Gem::Specification.new do |spec|
   spec.name = 'superinstance-flux-runtime'
-  spec.version = '1.0.0'
+  spec.version = "1.0.1"
   spec.summary = 'Pure Ruby FLUX ISA v3.0 virtual machine with runtime metaprogramming'
   spec.description = <<~DESC
     A pure Ruby implementation of the FLUX ISA v3.0 virtual machine.
